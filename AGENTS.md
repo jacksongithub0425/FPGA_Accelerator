@@ -25,6 +25,20 @@ Do not redefine the requested output to match a run. Reuse confirmed decisions
 without asking the user to repeat them. Ask only about unresolved choices
 that affect the requested work.
 
+## Confidentiality and data handling
+
+- Treat non-public engineering drawings and associated customer data as
+  confidential. This includes rendered images, extracted patches, annotations,
+  per-detection geometry, identifying metadata, filenames and local paths.
+- Use real drawings only for authorized local processing and validation.
+  Keep inputs and derived files in approved local storage outside version
+  control. Keep sensitive details out of shared logs and command output.
+- Never commit confidential material or transmit it to GitHub, cloud AI
+  services or other external destinations. A local client may still send
+  prompts and tool output to a remote service.
+- Use synthetic examples or approved, sanitized data for public tests,
+  documentation and external review. Follow the repository data policy.
+
 ## Where to start
 
 Read [requirements](docs/requirements.md) and [progress](docs/progress.md)
@@ -46,5 +60,3 @@ The two branches may contain different code even when these notes match.
   detailed requirements together. Keep run-specific numbers in performance.
 - Attribute every timing or speed claim to its workload, build, clock and
   validation level. Distinguish standalone IP from a combined overlay.
-- Keep private drawings, identifiers, local paths, per-detection geometry and
-  raw customer data out of this public repository. Follow its data policy.
